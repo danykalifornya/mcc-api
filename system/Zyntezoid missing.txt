@@ -1,0 +1,108 @@
+Zyntezoid missing
+57025: Forbidden
+Failed to fetch image for 57036: Forbidden
+Failed to fetch image for 57038: Forbidden
+Failed to fetch image for 57043: Forbidden
+Failed to fetch image for 57046a: Forbidden
+moon_knight_modular3
+she_hulk_leader5 en
+she_hulk_leader6
+she_hulk_leader8
+she_hulk_leader9 en
+she_hulk_leader10
+she_hulk_leader12
+shield_ops2
+vision_leader11
+
+wonder_man2 es
+wonder_man3 en
+wonder_man4
+wonder_man6
+wonder_man8
+wonder_man9
+wonder_man11
+wonder_man21 es
+wonder_man22 en
+
+hercules2
+hercules3
+hercules4 en
+hercules5
+hercules6 en
+hercules7
+hercules8 en
+hercules13
+hercules14 en
+
+fne missing
+art_museum_heist7
+art_museum_heist9
+bullseye8
+bullseye9
+bullseye14
+cops2
+daredevil3
+daredevil5
+daredevil7
+daredevil21
+electro8
+electro9 en
+electro10
+electro12
+electro14
+hammerhead8
+hammerhead9
+hammerhead10
+hammerhead14
+typhoid_mary7
+typhoid_mary11
+typhoid_mary14
+typhoid_mary15
+echo3
+echo5
+echo6
+echo7
+echo9
+echo20
+kingpin18
+kingpin19
+kingpin21
+kingpin22
+protection_racket9
+purple_man6
+purple_man15
+stop_the_presses9
+the_owl2
+tracksuit_mafia5
+tracksuit_mafia6
+the_getaway6
+the_getaway8
+
+jj
+jessica_jones4
+jessica_jones7
+jessica_jones8
+
+
+luke
+luke_cage3
+luke_cage6
+luke_cage12
+luke_cage14
+
+
+elektra3
+elektra5
+elektra7
+elektra9
+elektra13
+elektra22
+elektra25
+elektra27
+
+iron_fist2
+iron_fist3
+iron_fist6
+iron_fist8
+iron_fist19
+iron_fist20
